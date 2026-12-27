@@ -27,6 +27,15 @@ Agent engineer — building AI agents and the harnesses that keep them honest. L
 | [**jarvis**](https://github.com/dsribalaji/jarvis) | Push-to-talk Windows voice assistant — speech runs locally, the brain is a DeepSeek model. One-click setup. |
 | [**audiobook**](https://github.com/dsribalaji/audiobook) | Turns any PDF or EPUB into an audiobook in 17 languages — no API keys needed. |
 
+## Open Source
+
+Bug fixes open for review at other projects, each with a failing-case regression test:
+
+- [docling-project/docling #6315](https://github.com/docling-project/docling/pull/6315) — stop PNG-encoding every embedded DOCX picture twice
+- [sympy/sympy #31998](https://github.com/sympy/sympy/pull/31998) — permutation_matrix now rejects mismatched or duplicate vectors
+- [robbievanleeuwen/section-properties #603](https://github.com/robbievanleeuwen/section-properties/pull/603) — correct Super T girder web thickness and soffit geometry
+- [BasedHardware/omi #20617](https://github.com/BasedHardware/omi/pull/20617) — reject boolean coordinates and untrusted event IDs in tool inputs
+
 ## Connect
 
 Live demos: [Periapsis](https://dsribalaji.github.io/periapsis/) · [BalajiOS](https://dsribalaji.github.io/webos/) · [Free Chatbot](https://dsribalaji.github.io/openrouter-free-chatbot/)
