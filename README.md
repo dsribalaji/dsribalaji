@@ -21,10 +21,10 @@ Agent engineer — building AI agents and the harnesses that keep them honest. L
 
 | Project | What it is |
 |---|---|
-| [**dsh-plugins**](https://github.com/dsribalaji/dsh-plugins) | Eight production plugins for DeepSeek Harness — harness discipline, a JEV decision layer, and a DeepAI model bridge. |
+| [**Report-Writer**](https://github.com/dsribalaji/Report-Writer) | Streamlit app that turns a .docx template and a research topic into a formatted .docx/.pdf report with auto-generated diagrams. |
 | [**sriflow**](https://github.com/dsribalaji/sriflow) | Fourteen installable agent skills that carry an idea from thinking and planning through build, review, test, and ship. |
 | [**periapsis**](https://github.com/dsribalaji/periapsis) | Offline orbital-mechanics sandbox — a true-scale solar system and mission designer that runs in the browser. [Live demo](https://dsribalaji.github.io/periapsis/) |
-| [**jarvis**](https://github.com/dsribalaji/jarvis) | Push-to-talk Windows voice assistant — speech runs locally, the brain is a DeepSeek model. One-click setup. |
+| [**effex.dev**](https://github.com/dsribalaji/effex.dev) | PHP and MySQL AI business-analyst chat app with multi-provider LLM support and automatic deliverable generation. |
 | [**audiobook**](https://github.com/dsribalaji/audiobook) | Turns any PDF or EPUB into an audiobook in 17 languages — no API keys needed. |
 
 ## Open Source
@@ -35,6 +35,8 @@ Bug fixes open for review at other projects, each with a failing-case regression
 - [sympy/sympy #31998](https://github.com/sympy/sympy/pull/31998) — permutation_matrix now rejects mismatched or duplicate vectors
 - [robbievanleeuwen/section-properties #603](https://github.com/robbievanleeuwen/section-properties/pull/603) — correct Super T girder web thickness and soffit geometry
 - [BasedHardware/omi #20617](https://github.com/BasedHardware/omi/pull/20617) — reject boolean coordinates and untrusted event IDs in tool inputs
+- [Human-Agent-Society/reef #3402](https://github.com/Human-Agent-Society/reef/pull/3402) — keep counting repository commits past four full API pages
+- [tristinbaker/IdleFantasy #2309](https://github.com/tristinbaker/IdleFantasy/pull/2309) — name the Ancient Signet in the enchanting locked-gear note
 
 ## Connect
 
