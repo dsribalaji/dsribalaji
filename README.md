@@ -29,14 +29,16 @@ Agent engineer — building AI agents and the harnesses that keep them honest. L
 
 ## Open Source
 
-Bug fixes open for review at other projects, each with a failing-case regression test:
+Bug fixes at other projects, each with a failing-case regression test:
 
-- [docling-project/docling #6315](https://github.com/docling-project/docling/pull/6315) — stop PNG-encoding every embedded DOCX picture twice
-- [sympy/sympy #31998](https://github.com/sympy/sympy/pull/31998) — permutation_matrix now rejects mismatched or duplicate vectors
-- [robbievanleeuwen/section-properties #603](https://github.com/robbievanleeuwen/section-properties/pull/603) — correct Super T girder web thickness and soffit geometry
-- [BasedHardware/omi #20617](https://github.com/BasedHardware/omi/pull/20617) — reject boolean coordinates and untrusted event IDs in tool inputs
-- [Human-Agent-Society/reef #3402](https://github.com/Human-Agent-Society/reef/pull/3402) — keep counting repository commits past four full API pages
-- [tristinbaker/IdleFantasy #2309](https://github.com/tristinbaker/IdleFantasy/pull/2309) — name the Ancient Signet in the enchanting locked-gear note
+- **Merged upstream:** [tristinbaker/IdleFantasy #2309](https://github.com/tristinbaker/IdleFantasy/pull/2309) — name the Ancient Signet in the enchanting locked-gear note
+- **Open for review:**
+  - [aio-libs/aiohttp #14976](https://github.com/aio-libs/aiohttp/pull/14976) — make the `%%` escape in access log formats render a literal percent sign instead of failing every log line
+  - [docling-project/docling #6315](https://github.com/docling-project/docling/pull/6315) — stop PNG-encoding every embedded DOCX picture twice
+  - [sympy/sympy #31998](https://github.com/sympy/sympy/pull/31998) — permutation_matrix now rejects mismatched or duplicate vectors
+  - [robbievanleeuwen/section-properties #603](https://github.com/robbievanleeuwen/section-properties/pull/603) — correct Super T girder web thickness and soffit geometry
+  - [BasedHardware/omi #20617](https://github.com/BasedHardware/omi/pull/20617) — reject boolean coordinates and untrusted event IDs in tool inputs
+  - [Human-Agent-Society/reef #3402](https://github.com/Human-Agent-Society/reef/pull/3402) — keep counting repository commits past four full API pages
 
 ## Connect
 
