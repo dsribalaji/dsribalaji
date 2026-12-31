@@ -39,7 +39,6 @@ Bug fixes at other projects, each with a failing-case regression test:
   - [aio-libs/aiohttp #14974](https://github.com/aio-libs/aiohttp/pull/14974) — let the per-request cookie limits be raised or turned off, and log omissions at WARNING
   - [getsentry/sentry-python #8668](https://github.com/getsentry/sentry-python/pull/8668) — keep the `gen_ai.chat` span when an Anthropic reply carries `"content": null`
   - [sympy/sympy #31998](https://github.com/sympy/sympy/pull/31998) — `permutation_matrix` rejects mismatched or duplicate vectors
-  - [BasedHardware/omi #20617](https://github.com/BasedHardware/omi/pull/20617) — reject boolean coordinates and untrusted event IDs in tool inputs
   - [kyegomez/swarms #4887](https://github.com/kyegomez/swarms/pull/4887), [#4886](https://github.com/kyegomez/swarms/pull/4886), [#4879](https://github.com/kyegomez/swarms/pull/4879) — cron history, tool-result serialisation, sqlite channel paths
 
 ## Connect
